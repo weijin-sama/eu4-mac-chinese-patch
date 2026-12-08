@@ -1,0 +1,11 @@
+--- !tapi-tbd
+tbd-version:     4
+targets:         [ x86_64-macos ]
+install-name:    '/usr/lib/libSystem.B.dylib'
+current-version: 1311
+exports:
+  - targets:     [ x86_64-macos ]
+    symbols:     [ _open, _write, _snprintf, _strcmp, _calloc, _dlsym, _getenv, _toupper, _tolower, _vm_protect, _vm_allocate, _mach_task_self_,
+                   __dyld_get_image_header, __dyld_get_image_vmaddr_slide,
+                   _pthread_create, _sleep, _sysctlbyname, _getpid, _memset, _memcpy, _bzero, dyld_stub_binder ]
+...
